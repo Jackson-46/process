@@ -1,0 +1,40 @@
+*{
+    margin: 0px;
+}
+
+nav img{
+    width:60px;
+    height:60px;
+}
+
+nav{
+    background-color: rgb(19, 128, 172);
+    color:white;
+    font-size:20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+    
+}
+
+
+
+nav a:hover{
+    color: brown;
+    cursor: pointer;
+}
+.onlinelogo h2{
+    display: flex;
+    color: white;
+}
+.loan{
+    background-color: rgb(80, 105, 89);
+}
+.family{
+    background-color: rgb(253, 255, 116);
+}
+.party{
+    display: flex;
+}
